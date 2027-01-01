@@ -131,7 +131,7 @@ IT 行业相对于一般传统行业，发展更新速度更快，一旦停止�
 
 教程内容（markdown / 代码示例 / 图片）以 [CC BY 4.0](LICENSE) 协议授权。
 
-© 2017–2026 [walter201230](https://github.com/walter201230)。任何人可以自由分享和改编，仅需署名原作者
+© 2017–2027 [walter201230](https://github.com/walter201230)。任何人可以自由分享和改编，仅需署名原作者
 
 ## Star History
 
